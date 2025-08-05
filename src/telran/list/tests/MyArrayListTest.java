@@ -4,7 +4,6 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import telran.list.model.MyArrayList;
 
-import javax.lang.model.element.Element;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
@@ -219,7 +218,7 @@ public class MyArrayListTest {
         try {
             intList.add(6, 100);
             fail("Expected IndexOutOfBoundsException");
-        } catch (IndexOutOfBoundsException e){
+        } catch (IndexOutOfBoundsException _){
         }
     }
 
